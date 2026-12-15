@@ -29,3 +29,12 @@ build/
 
 # Logs
 *.log
+
+# Node
+node_modules/
+
+# Collector agent runtime files and credentials
+serviceAccountKey.json
+dead_letter_queue.json
+dlq_retry.json
+logs/
